@@ -1,0 +1,12 @@
+#!/bin/bash
+
+if [ -z "$1" ]; then
+  read -p "Enter project name: " NAME
+else
+  NAME=$1
+fi
+
+mkdir -p "$NAME"
+touch "$NAME/main.py" "$NAME/main_test.py"
+
+echo "Project '$NAME' created!"
